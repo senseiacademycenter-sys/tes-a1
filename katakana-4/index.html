@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Latihan Katakana Pertemuan 4</title>
-<meta name="description" content="Latihan katakana ハ〜ン, dakuon, dan handakuon, Sensei Academy Center">
+<meta name="description" content="Latihan katakana ハ〜ン, dakuon, handakuon, dan ャュョ, Sensei Academy Center">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -43,12 +43,12 @@ input{width:100%;padding:12px 14px;border:1.5px solid var(--line);border-radius:
 <header><div class="sun"></div><div class="in">
 <div class="brand">Sensei Academy Center</div>
 <h1>Latihan Katakana</h1>
-<p>Kelas N5 · Pertemuan 4 · ハ〜ン + dakuon dan handakuon · 20 menit</p>
+<p>Kelas N5 · Pertemuan 4 · ハ〜ン, dakuon, handakuon, ャュョ · 25 menit</p>
 </div></header>
 <main>
 <section id="start" class="card">
 <h2 style="margin:0">Petunjuk</h2>
-<p>Latihan ini mengulang katakana ハ〜ン, dakuon, dan handakuon. Pilih satu jawaban yang paling tepat. Kamu boleh maju, mundur, dan mengganti jawaban sebelum mengumpulkan. Waktu mulai berjalan saat menekan <b>Mulai latihan</b>. Kerjakan tanpa melihat catatan, ya.</p>
+<p>Latihan ini mengulang katakana ハ〜ン, dakuon, handakuon, dan ャ ュ ョ kecil. Pilih satu jawaban yang paling tepat. Kamu boleh maju, mundur, dan mengganti jawaban sebelum mengumpulkan. Waktu mulai berjalan saat menekan <b>Mulai latihan</b>. Kerjakan tanpa melihat catatan, ya.</p>
 <div class="sec-list" id="secinfo"></div>
 <label for="nama">Nama lengkap</label>
 <input id="nama" autocomplete="name" placeholder="Contoh: Siti Aminah">
@@ -89,7 +89,7 @@ dialog{border:0;border-radius:16px;padding:22px;max-width:420px;width:calc(100% 
 dialog::backdrop{background:#0008}
 </style>
 <section id="exam">
-<div class="top"><div class="topin"><b id="who"></b><span class="timer" id="timer">20:00</span></div>
+<div class="top"><div class="topin"><b id="who"></b><span class="timer" id="timer">25:00</span></div>
 <div class="tabs" id="tabs"></div></div>
 <div class="card">
 <div class="qhead"><span id="qnum"></span><span id="qsec"></span></div>
@@ -134,11 +134,12 @@ dialog::backdrop{background:#0008}
 
 <script>
 {
-const WA='6282320668923',MIN=20,KEY='sac-katakana-p4-v1';
+const WA='6282320668923',MIN=25,KEY='sac-katakana-p4-v2';
 const SEC=[
  {n:'Membaca Huruf',jp:'もじ'},
  {n:'Dakuon & Handakuon',jp:'゛ ゜'},
  {n:'Kosakata',jp:'ことば'},
+ {n:'Huruf Kecil ャュョ',jp:'ャ ュ ョ'},
  {n:'Menulis Kata',jp:'カタカナ'}
 ];
 // o: [jawaban benar, ...pilihan salah]
@@ -167,12 +168,18 @@ const Q=[
 {s:2,i:"Apa arti kata ini?",q:"スーパー",o:["supermarket", "sup", "jas", "sepatu"]},
 {s:2,i:"Bagaimana cara membaca kata ini?",q:"レストラン",o:["resutoran", "resutaran", "remutoran", "rusutoren"]},
 {s:2,i:"Apa arti kata ini?",q:"バナナ",o:["pisang", "nanas", "mangga", "bayam"]},
-{s:3,i:"Pilih tulisan katakana yang benar.",q:"hoteru（hotel）",o:["ホテル", "ホテレ", "オテル", "ホチル"]},
-{s:3,i:"Pilih tulisan katakana yang benar.",q:"rāmen（ramen）",o:["ラーメン", "ラーメソ", "ワーメン", "ラメーン"]},
-{s:3,i:"Pilih tulisan katakana yang benar.",q:"meron（melon）",o:["メロン", "ヌロン", "メコン", "メロソ"]},
-{s:3,i:"Pilih tulisan katakana yang benar.",q:"piano（piano）",o:["ピアノ", "ビアノ", "ヒアノ", "ピアソ"]},
-{s:3,i:"Pilih tulisan katakana yang benar.",q:"miruku（susu）",o:["ミルク", "ミレク", "シルク", "ミルタ"]},
-{s:3,i:"Pilih tulisan katakana yang benar.",q:"doa（pintu）",o:["ドア", "トア", "ドマ", "デア"]}
+{s:3,i:"Bagaimana cara membaca huruf ini?",q:"キャ",o:["kya", "kiya", "sha", "kyo"]},
+{s:3,i:"Bagaimana cara membaca huruf ini?",q:"シュ",o:["shu", "shiyu", "sho", "chu"]},
+{s:3,i:"Bagaimana cara membaca huruf ini?",q:"チョ",o:["cho", "chiyo", "sho", "chu"]},
+{s:3,i:"Pilih huruf katakana yang dibaca seperti ini.",q:"ja",o:["ジャ", "ジヤ", "シャ", "ジュ"]},
+{s:3,i:"Apa arti kata ini?",q:"ニュース",o:["berita", "susu", "celana", "baru"]},
+{s:3,i:"Pilih tulisan katakana yang benar.",q:"shatsu（kemeja）",o:["シャツ", "シヤツ", "シュツ", "チャツ"]},
+{s:4,i:"Pilih tulisan katakana yang benar.",q:"hoteru（hotel）",o:["ホテル", "ホテレ", "オテル", "ホチル"]},
+{s:4,i:"Pilih tulisan katakana yang benar.",q:"rāmen（ramen）",o:["ラーメン", "ラーメソ", "ワーメン", "ラメーン"]},
+{s:4,i:"Pilih tulisan katakana yang benar.",q:"meron（melon）",o:["メロン", "ヌロン", "メコン", "メロソ"]},
+{s:4,i:"Pilih tulisan katakana yang benar.",q:"piano（piano）",o:["ピアノ", "ビアノ", "ヒアノ", "ピアソ"]},
+{s:4,i:"Pilih tulisan katakana yang benar.",q:"miruku（susu）",o:["ミルク", "ミレク", "シルク", "ミルタ"]},
+{s:4,i:"Pilih tulisan katakana yang benar.",q:"doa（pintu）",o:["ドア", "トア", "ドマ", "デア"]}
 ];
 const $=i=>document.getElementById(i);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
