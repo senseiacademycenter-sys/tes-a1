@@ -48,7 +48,7 @@ input{width:100%;padding:12px 14px;border:1.5px solid var(--line);border-radius:
 <main>
 <section id="start" class="card">
 <h2 style="margin:0">Petunjuk</h2>
-<p>Tes ini mencakup semua materi Pertemuan 1 sampai 4: hiragana, katakana, dakuon, handakuon, bunyi panjang, ャ ュ ョ kecil, dan kosakata. Pilih satu jawaban yang paling tepat. Kamu boleh maju, mundur, dan mengganti jawaban sebelum mengumpulkan. Waktu mulai berjalan saat menekan <b>Mulai tes</b>. Kerjakan sendiri tanpa melihat catatan, ya.</p>
+<p>Tes ini mencakup semua materi Pertemuan 1 sampai 4: hiragana, katakana, dakuon, handakuon, bunyi panjang, huruf kecil ャ ュ ョ ッ, dan kosakata. Pilih satu jawaban yang paling tepat. Kamu boleh maju, mundur, dan mengganti jawaban sebelum mengumpulkan. Waktu mulai berjalan saat menekan <b>Mulai tes</b>. Kerjakan sendiri tanpa melihat catatan, ya.</p>
 <div class="sec-list" id="secinfo"></div>
 <label for="nama">Nama lengkap</label>
 <input id="nama" autocomplete="name" placeholder="Contoh: Siti Aminah">
@@ -135,12 +135,12 @@ dialog::backdrop{background:#0008}
 
 <script>
 {
-const MIN=40,KEY='sac-tes-kana-v1';
+const MIN=40,KEY='sac-tes-kana-v2';
 const SEC=[
  {n:'Hiragana Dasar',jp:'ひらがな'},
  {n:'Hiragana Dakuon',jp:'が・ぱ'},
  {n:'Katakana Dasar',jp:'カタカナ'},
- {n:'Katakana Lanjutan',jp:'ガ・パ・ャ・ー'},
+ {n:'Katakana Lanjutan',jp:'ガ・ャ・ッ・ー'},
  {n:'Kosakata',jp:'ことば'}
 ];
 // o: [jawaban benar, ...pilihan salah]
@@ -175,14 +175,14 @@ const Q=[
 {s:2,i:"Pilih katakana untuk hiragana ini.",q:"む",o:["ム", "マ", "ス", "メ"]},
 {s:2,i:"Pilih katakana untuk hiragana ini.",q:"ろ",o:["ロ", "コ", "ユ", "ヨ"]},
 {s:2,i:"Pilih katakana untuk hiragana ini.",q:"ほ",o:["ホ", "モ", "ヒ", "オ"]},
-{s:3,i:"Bagaimana cara membaca huruf ini?",q:"グ",o:["gu", "ku", "da", "ge"]},
 {s:3,i:"Bagaimana cara membaca huruf ini?",q:"ピ",o:["pi", "bi", "hi", "pe"]},
 {s:3,i:"Bagaimana cara membaca huruf ini?",q:"ジュ",o:["ju", "jiyu", "shu", "jo"]},
 {s:3,i:"Bagaimana cara membaca huruf ini?",q:"チャ",o:["cha", "chiya", "sha", "cho"]},
-{s:3,i:"Bagaimana cara membaca huruf ini?",q:"リョ",o:["ryo", "riyo", "kyo", "ryu"]},
 {s:3,i:"Pilih huruf yang dibaca seperti ini.",q:"sho",o:["ショ", "シヨ", "シュ", "チョ"]},
 {s:3,i:"Ada berapa ketukan pada kata ini?",q:"タクシー",o:["4 ketukan", "3 ketukan", "5 ketukan", "2 ketukan"]},
 {s:3,i:"Pilih tulisan katakana yang benar.",q:"kēki（kue）",o:["ケーキ", "ケキ", "ケキー", "ケイキ"]},
+{s:3,i:"Bagaimana cara membaca kata ini?",q:"コップ",o:["koppu", "kopu", "kotsupu", "kōpu"]},
+{s:3,i:"Pilih tulisan katakana yang benar.",q:"beddo（tempat tidur）",o:["ベッド", "ベド", "ベツド", "ベード"]},
 {s:4,i:"Apa arti kata ini?",q:"ねこ",o:["kucing", "anjing", "ikan", "burung"]},
 {s:4,i:"Apa arti kata ini?",q:"でんわ",o:["telepon", "televisi", "kereta", "lampu"]},
 {s:4,i:"Apa arti kata ini?",q:"くるま",o:["mobil", "sepeda", "rumah", "jalan"]},
